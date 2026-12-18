@@ -1,0 +1,6 @@
+{
+  "name": "TripWise — Smart AI Travel Planner",
+  "description": "MERN-stack multi-agent AI travel planning platform with destination discovery, deterministic budget optimization, day-wise itineraries, travel research, and packing assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
